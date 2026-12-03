@@ -81,9 +81,8 @@ export function Nav() {
 
         <ul
           id={PANEL_ID}
-          className={`${
-            open ? 'flex' : 'hidden'
-          } absolute left-0 right-0 top-full z-10 mt-8 flex-col gap-4 rounded-cards bg-limestone p-16 xl:static xl:mt-0 xl:flex xl:flex-row xl:items-center xl:gap-9 xl:rounded-none xl:bg-transparent xl:p-0`}
+          data-open={open ? '' : undefined}
+          className="nav-panel absolute left-0 right-0 top-full z-10 mt-8 flex-col gap-4 rounded-cards bg-limestone p-16 xl:static xl:mt-0 xl:flex xl:flex-row xl:items-center xl:gap-9 xl:rounded-none xl:bg-transparent xl:p-0"
         >
           {LINKS.map((link) => (
             <li key={link.href}>
@@ -111,9 +110,14 @@ export function Nav() {
           aria-controls={PANEL_ID}
           aria-label={open ? 'Close menu' : 'Open menu'}
           onClick={() => setOpen((value) => !value)}
-          className="flex shrink-0 items-center rounded-pills px-12 py-12 text-obsidian xl:hidden"
+          className="pressable flex shrink-0 items-center rounded-pills px-12 py-12 text-obsidian xl:hidden"
         >
-          {open ? <CloseGlyph /> : <MenuGlyph />}
+          {/* Both marks hold one cell so the trigger can turn over rather than
+              jump: the menu mark rotates out as the close mark rotates in. */}
+          <span aria-hidden data-open={open ? '' : undefined} className="glyph-swap">
+            <MenuGlyph />
+            <CloseGlyph />
+          </span>
         </button>
       </nav>
     </header>

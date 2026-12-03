@@ -84,7 +84,7 @@ function ProjectRow({ project }: { project: Project }) {
 
         {/* The chevron stays the last thing in the row, so a stack mark is
             never mistaken for it. */}
-        <ChevronGlyph className="col-start-3 row-start-1 mt-4 shrink-0 justify-self-end transition-transform group-open:rotate-180 motion-reduce:transition-none" />
+        <ChevronGlyph className="col-start-3 row-start-1 mt-4 shrink-0 justify-self-end transition-transform ease-move group-open:rotate-180 motion-reduce:transition-none" />
       </summary>
 
       {/* The body aligns under the title it belongs to, on the widths where the

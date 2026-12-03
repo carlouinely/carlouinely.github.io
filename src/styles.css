@@ -115,8 +115,23 @@
   /* Motion is restrained and one-shot. The easing is a soft ease-out and the
      two durations cover the scroll reveal and the hero entrance. */
   --ease-reveal: cubic-bezier(0.22, 1, 0.36, 1);
+  /* An element already on screen that travels — the action arrow, the chevron
+     turning over, the nav panel returning under its trigger — takes the
+     symmetric curve. An ease-out on a move that starts and ends mid-view reads
+     as a jerk at both ends. */
+  --ease-move: cubic-bezier(0.4, 0, 0.2, 1);
   --duration-reveal: 600ms;
   --duration-entrance: 700ms;
+  /* The pointer's timings. `--duration-panel-exit` is derived, never restated:
+     an exit that is 80% of its entrance can't drift out of ratio. */
+  --duration-hover: 150ms;
+  --duration-press: 130ms;
+  --duration-panel: 200ms;
+  --duration-panel-exit: calc(var(--duration-panel) * 0.8);
+
+  /* The default a Tailwind `transition-*` utility falls back to, so the 150ms
+     every hover shares is declared once. */
+  --default-transition-duration: 150ms;
 
   /* The sticky nav pill's own band, measured off the rendered header rather than
      derived: the pill's height follows its content. A section carries the block
@@ -237,7 +252,93 @@
     height: var(--spacing-8);
     border-radius: var(--radius-pills);
     background-color: var(--color-ember);
-    transition: opacity 150ms var(--ease-reveal);
+    transition: opacity var(--duration-hover) var(--ease-reveal);
+  }
+
+  /* The collapsed nav's panel. It hangs under the pill, so it grows out of the
+     top edge the trigger sits on and returns to it. `display` is transitioned
+     discretely, which is what lets a panel that is truly `display: none` when
+     shut fade and scale at all: it flips on at the start of the entrance and
+     off at the end of the exit. A browser without discrete transitions falls
+     back to today's instant swap. */
+  .nav-panel {
+    display: none;
+    opacity: 0;
+    transform: scale(0.95) translateY(-4px);
+    transform-origin: right top;
+    pointer-events: none;
+  }
+
+  .nav-panel[data-open] {
+    display: flex;
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .nav-panel {
+      transition:
+        opacity var(--duration-panel-exit) var(--ease-reveal),
+        transform var(--duration-panel-exit) var(--ease-reveal),
+        display var(--duration-panel-exit) allow-discrete;
+    }
+
+    .nav-panel[data-open] {
+      transition-duration: var(--duration-panel), var(--duration-panel), var(--duration-panel);
+    }
+  }
+
+  /* A panel coming out of `display: none` has no previous style to interpolate
+     from, so its first frame is declared here; without it the entrance would
+     snap while the exit still faded. Scoped to the collapsed nav, which is the
+     only place the panel is ever shut. */
+  @media (max-width: 79.999rem) {
+    @starting-style {
+      .nav-panel[data-open] {
+        opacity: 0;
+        transform: scale(0.95) translateY(-4px);
+      }
+    }
+  }
+
+  /* Above the breakpoint the links are a row inside the pill, so the panel is
+     never shut and has nothing to animate. */
+  @media (min-width: 80rem) {
+    .nav-panel,
+    .nav-panel[data-open] {
+      display: flex;
+      opacity: 1;
+      transform: none;
+      pointer-events: auto;
+      transition: none;
+    }
+  }
+
+  /* The trigger's mark turns over instead of jumping: both marks hold the same
+     cell and cross, one rotating out as the other rotates in. */
+  .glyph-swap {
+    display: grid;
+  }
+
+  .glyph-swap > * {
+    grid-area: 1 / 1;
+  }
+
+  .glyph-swap[data-open] > :first-child,
+  .glyph-swap:not([data-open]) > :last-child {
+    opacity: 0;
+    transform: scale(0.8) rotate(45deg);
+    filter: blur(0.5px);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .glyph-swap > * {
+      transition:
+        opacity var(--duration-hover) var(--ease-move),
+        transform var(--duration-hover) var(--ease-move),
+        filter var(--duration-hover) var(--ease-move);
+    }
   }
 
   /* A row that divides itself from the one above with the page's dotted rule,
@@ -389,14 +490,24 @@
   }
 
   /* The signature Caldera motif: orange halftone dots over the plasma-violet to
-     ember gradient, used at hero scale for brand artwork and Placeholders. */
+     ember gradient, used at hero scale for brand artwork and Placeholders. The
+     dot screen is its own layer so the one place it moves — the hero printing
+     it — scales that layer instead of repainting a background-size ramp on
+     every frame of a 900ms entrance. The block clips the layer, which is what
+     keeps the screen inside its own radius as it tightens. */
   .media-halftone {
-    background-image:
-      radial-gradient(circle, var(--color-ember) 1.5px, transparent 1.6px),
-      linear-gradient(45deg, var(--color-plasma-violet), var(--color-ember));
-    background-size:
-      10px 10px,
-      100% 100%;
+    position: relative;
+    overflow: hidden;
+    background-image: linear-gradient(45deg, var(--color-plasma-violet), var(--color-ember));
+  }
+
+  .media-halftone::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle, var(--color-ember) 1.5px, transparent 1.6px);
+    background-size: 10px 10px;
+    transform-origin: left top;
   }
 
   /* The hero claim. Each word owns a line box, and that box is the mask the
@@ -436,9 +547,24 @@
     line-height: var(--leading-body);
     white-space: nowrap;
     transition:
-      background-color 150ms var(--ease-reveal),
-      border-color 150ms var(--ease-reveal),
-      color 150ms var(--ease-reveal);
+      background-color var(--duration-hover) var(--ease-reveal),
+      border-color var(--duration-hover) var(--ease-reveal),
+      color var(--duration-hover) var(--ease-reveal),
+      transform var(--duration-press) var(--ease-reveal);
+  }
+
+  /* The press. A control gives 3% under the pointer and releases on its own the
+     moment the pointer leaves, because only the transform is transitioned: the
+     pressed state is never latched. */
+  .pressable {
+    transition: transform var(--duration-press) var(--ease-reveal);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .action-pill:not(:disabled):active,
+    .pressable:active {
+      transform: scale(0.97);
+    }
   }
 
   .action-pill--primary {
@@ -700,9 +826,10 @@
     /* A list reveals as a list: each item steps in behind the one before it.
        The step is published as `--stag`, so a mark inside an item (the
        employment dot) lands with the entry it marks rather than all at once.
-       The total delay stays capped, and the step is short enough that a four
-       item list still lands inside one beat. A list that reads as rows of one
-       table steps in from the left, matching the rule that opens each row. */
+       The step is 30ms — short enough that a six item list still lands inside
+       one beat — and the opening delay stays capped at the sixth item. A list
+       that reads as rows of one table steps in from the left, matching the rule
+       that opens each row. */
     .reveal-enabled [data-reveal]:not([data-visible]) [data-stagger] > * {
       opacity: 0;
       transform: translate(var(--stag-x, 0px), var(--stag-y, 16px));
@@ -725,23 +852,23 @@
     }
 
     .reveal-enabled [data-stagger] > :nth-child(2) {
-      --stag: 180ms;
+      --stag: 150ms;
     }
 
     .reveal-enabled [data-stagger] > :nth-child(3) {
-      --stag: 240ms;
+      --stag: 180ms;
     }
 
     .reveal-enabled [data-stagger] > :nth-child(4) {
-      --stag: 300ms;
+      --stag: 210ms;
     }
 
     .reveal-enabled [data-stagger] > :nth-child(5) {
-      --stag: 360ms;
+      --stag: 240ms;
     }
 
     .reveal-enabled [data-stagger] > :nth-child(n + 6) {
-      --stag: 420ms;
+      --stag: 270ms;
     }
 
     /* The employment dot lands on the spine a beat behind its entry, so the
@@ -770,7 +897,10 @@
       animation: art-print 820ms var(--ease-reveal) 160ms both;
     }
 
-    .reveal-enabled [data-hero] .hero-art .media-halftone {
+    /* The screen tightens on its own layer, under the wipe that reveals it, so
+       the entrance paints the panel once instead of resizing its background
+       on every frame. */
+    .reveal-enabled [data-hero] .hero-art .media-halftone::after {
       animation: halftone-print 900ms var(--ease-reveal) 160ms both;
     }
 
@@ -786,13 +916,14 @@
 
   /* A card answers the pointer the way its title already does: the thumbnail
      leans in a hair and an action's arrow steps forward. Both are movement, so
-     both are confined to motion-safe visits. */
+     both are confined to motion-safe visits. The arrow travels, so it takes the
+     symmetric curve; the lean is a scale, not travel, and keeps the ease-out. */
   .media-zoom {
     transition: transform 400ms var(--ease-reveal);
   }
 
   .arrow-nudge {
-    transition: transform 300ms var(--ease-reveal);
+    transition: transform 300ms var(--ease-move);
   }
 
   @media (prefers-reduced-motion: no-preference) {
@@ -885,17 +1016,15 @@
 }
 
 /* The halftone motif read as motion: the dot grid arrives coarse and tightens
-   into its printed screen, so the panel is printed rather than merely revealed. */
+   into its printed screen, so the panel is printed rather than merely revealed.
+   The scale is the grid ratio (24px coarse / 10px final), applied to the dot
+   layer the block clips, so the whole gesture stays on the compositor. */
 @keyframes halftone-print {
   from {
-    background-size:
-      24px 24px,
-      100% 100%;
+    transform: scale(2.4);
   }
 
   to {
-    background-size:
-      10px 10px,
-      100% 100%;
+    transform: none;
   }
 }

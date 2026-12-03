@@ -223,6 +223,8 @@ The page behaves like a printed catalogue: year chapters, specimen rows, a dated
 
 Hover raises nothing: it changes colour (150ms) or moves content 4px (an arrow, a 1.03 thumbnail lean). Anything that would need a shadow to read as floating is instead given a surface.
 
+A press is the only other answer the pointer gets: a pill gives 3% under the finger (130ms) and releases on its own when the pointer leaves. Anything already on screen that travels — the arrow's 4px step, the chevron turning over, the collapsed nav's panel arriving under its trigger — takes the symmetric curve; entrances keep the soft ease-out. The panel opens in 200ms and returns in 160ms, because an exit is derived at 80% of its entrance rather than restated. The closed nav's two marks cross over in one cell instead of cutting.
+
 ### Named Rules
 
 **The Flat-By-Law Rule.** If a composition needs a shadow to separate two surfaces, the surfaces are wrong. Reach for tone, a dotted rule, or a band.
