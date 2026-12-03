@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T02:16:49.981Z",
+  "title": "Design System: Caldera",
+  "extensions": {
+    "colorMeta": {
+      "ember": {
+        "role": "primary",
+        "displayName": "Ember",
+        "canonical": "#fc5000",
+        "tonalRamp": [
+          "oklch(16.0% 0.1270 37.88)",
+          "oklch(28.0% 0.1744 37.88)",
+          "oklch(40.0% 0.2066 37.88)",
+          "oklch(52.0% 0.2185 37.88)",
+          "oklch(64.0% 0.2084 37.88)",
+          "oklch(76.0% 0.1777 37.88)",
+          "oklch(87.0% 0.1357 37.88)",
+          "oklch(95.0% 0.0999 37.88)"
+        ]
+      },
+      "ember-ink": {
+        "role": "primary",
+        "displayName": "Ember Ink",
+        "canonical": "#b23500",
+        "tonalRamp": [
+          "oklch(16.0% 0.0983 37.61)",
+          "oklch(28.0% 0.1349 37.61)",
+          "oklch(40.0% 0.1598 37.61)",
+          "oklch(52.0% 0.1690 37.61)",
+          "oklch(64.0% 0.1612 37.61)",
+          "oklch(76.0% 0.1375 37.61)",
+          "oklch(87.0% 0.1050 37.61)",
+          "oklch(95.0% 0.0773 37.61)"
+        ]
+      },
+      "plasma-violet": {
+        "role": "secondary",
+        "displayName": "Plasma Violet",
+        "canonical": "#524ae9",
+        "tonalRamp": [
+          "oklch(16.0% 0.1337 277.08)",
+          "oklch(28.0% 0.1836 277.08)",
+          "oklch(40.0% 0.2174 277.08)",
+          "oklch(52.0% 0.2300 277.08)",
+          "oklch(64.0% 0.2193 277.08)",
+          "oklch(76.0% 0.1871 277.08)",
+          "oklch(87.0% 0.1428 277.08)",
+          "oklch(95.0% 0.1051 277.08)"
+        ]
+      },
+      "sulfur": {
+        "role": "tertiary",
+        "displayName": "Sulfur",
+        "canonical": "#f5f28e",
+        "tonalRamp": [
+          "oklch(16.0% 0.0712 107.03)",
+          "oklch(28.0% 0.0977 107.03)",
+          "oklch(40.0% 0.1157 107.03)",
+          "oklch(52.0% 0.1224 107.03)",
+          "oklch(64.0% 0.1168 107.03)",
+          "oklch(76.0% 0.0996 107.03)",
+          "oklch(87.0% 0.0760 107.03)",
+          "oklch(95.0% 0.0560 107.03)"
+        ]
+      },
+      "pumice": {
+        "role": "neutral",
+        "displayName": "Pumice",
+        "canonical": "#e2e2df",
+        "tonalRamp": [
+          "oklch(16.0% 0.0023 106.48)",
+          "oklch(28.0% 0.0032 106.48)",
+          "oklch(40.0% 0.0038 106.48)",
+          "oklch(52.0% 0.0040 106.48)",
+          "oklch(64.0% 0.0038 106.48)",
+          "oklch(76.0% 0.0033 106.48)",
+          "oklch(87.0% 0.0025 106.48)",
+          "oklch(95.0% 0.0018 106.48)"
+        ]
+      },
+      "limestone": {
+        "role": "neutral",
+        "displayName": "Limestone",
+        "canonical": "#f7f6f2",
+        "tonalRamp": [
+          "oklch(16.0% 0.0031 95.10)",
+          "oklch(28.0% 0.0043 95.10)",
+          "oklch(40.0% 0.0051 95.10)",
+          "oklch(52.0% 0.0054 95.10)",
+          "oklch(64.0% 0.0052 95.10)",
+          "oklch(76.0% 0.0044 95.10)",
+          "oklch(87.0% 0.0034 95.10)",
+          "oklch(95.0% 0.0025 95.10)"
+        ]
+      },
+      "obsidian": {
+        "role": "neutral",
+        "displayName": "Obsidian",
+        "canonical": "#070607",
+        "tonalRamp": [
+          "oklch(16.0% 0.0021 325.79)",
+          "oklch(28.0% 0.0029 325.79)",
+          "oklch(40.0% 0.0034 325.79)",
+          "oklch(52.0% 0.0036 325.79)",
+          "oklch(64.0% 0.0035 325.79)",
+          "oklch(76.0% 0.0030 325.79)",
+          "oklch(87.0% 0.0023 325.79)",
+          "oklch(95.0% 0.0017 325.79)"
+        ]
+      },
+      "chalk": {
+        "role": "neutral",
+        "displayName": "Chalk",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(16.0% 0.0000 89.88)",
+          "oklch(28.0% 0.0000 89.88)",
+          "oklch(40.0% 0.0000 89.88)",
+          "oklch(52.0% 0.0000 89.88)",
+          "oklch(64.0% 0.0000 89.88)",
+          "oklch(76.0% 0.0000 89.88)",
+          "oklch(87.0% 0.0000 89.88)",
+          "oklch(95.0% 0.0000 89.88)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The largest opening claim and the 404 numeral. One per surface at most."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Every page and section heading, the Projects Index title, a Case Study title, and the 80px lead Project and closing ask."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "A Project title inside a specimen row."
+      },
+      "subheading": {
+        "displayName": "Subheading",
+        "purpose": "A credited Case Study title beside an employment role, and a pull quote inside prose."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running copy, summaries, and action labels. Always held to a measure token."
+      },
+      "body-sm": {
+        "displayName": "Body small",
+        "purpose": "Metadata: a year, a stack name, a tag, a date."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "12px uppercase micro-labels only: 'On this page', 'Previous', 'Next', 'By year', '2 projects', a fact label."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-reveal",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "The only easing curve: entrances, state transitions, and the hover step."
+      },
+      {
+        "name": "duration-entrance",
+        "value": "700ms",
+        "purpose": "A block's entrance: the claim printing, a band pouring, a rule drawing."
+      },
+      {
+        "name": "duration-reveal",
+        "value": "600ms",
+        "purpose": "The quiet baseline entrance every non-band section uses."
+      },
+      {
+        "name": "state-transition",
+        "value": "150ms",
+        "purpose": "Colour changes on actions, links, and the nav's active dot."
+      },
+      {
+        "name": "hover-step",
+        "value": "300ms / 400ms",
+        "purpose": "A 4px arrow step and a 1.03 media lean. Movement only; nothing lifts."
+      },
+      {
+        "name": "spine-draw",
+        "value": "900ms",
+        "purpose": "The employment spine growing down from its first dot, and the halftone screen tightening."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "reading-frame",
+        "value": "1120px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action Pill",
+      "kind": "button",
+      "refersTo": "action-primary",
+      "description": "The page's one action. Ember fill with an Obsidian label; inverts to Obsidian on hover.",
+      "html": "<button class=\"ds-action-primary\" type=\"button\">Download CV</button>",
+      "css": ".ds-action-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1.5px solid var(--color-ember, #fc5000); border-radius: var(--radius-pills, 800px); background: var(--color-ember, #fc5000); color: var(--color-obsidian, #070607); padding: var(--spacing-12, 12px) var(--spacing-24, 24px); font-family: var(--font-dm-sans, sans-serif); font-size: var(--text-body, 16px); font-weight: 500; line-height: 1.55; white-space: nowrap; cursor: pointer; transition: background-color 150ms cubic-bezier(0.22, 1, 0.36, 1), border-color 150ms cubic-bezier(0.22, 1, 0.36, 1), color 150ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-action-primary:hover { background: var(--color-obsidian, #070607); border-color: var(--color-obsidian, #070607); color: var(--color-chalk, #fff); } .ds-action-primary:focus-visible { outline: 2px solid var(--color-ember, #fc5000); outline-offset: 2px; }"
+    },
+    {
+      "name": "Quiet Action Pill",
+      "kind": "button",
+      "refersTo": "action-quiet",
+      "description": "The secondary action and the way back to a parent surface. Obsidian outline; border and label turn Ember Ink on hover.",
+      "html": "<a class=\"ds-action-quiet\" href=\"#\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 12H5m6-7-7 7 7 7\"/></svg>Back to home</a>",
+      "css": ".ds-action-quiet { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1.5px solid var(--color-obsidian, #070607); border-radius: var(--radius-pills, 800px); background: transparent; color: var(--color-obsidian, #070607); padding: var(--spacing-12, 12px) var(--spacing-24, 24px); font-family: var(--font-dm-sans, sans-serif); font-size: var(--text-body, 16px); font-weight: 500; line-height: 1.55; text-decoration: none; white-space: nowrap; cursor: pointer; transition: border-color 150ms cubic-bezier(0.22, 1, 0.36, 1), color 150ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-action-quiet:hover { border-color: var(--color-ember-ink, #b23500); color: var(--color-ember-ink, #b23500); } .ds-action-quiet:focus-visible { outline: 2px solid var(--color-ember, #fc5000); outline-offset: 2px; }"
+    },
+    {
+      "name": "Dark Surface Action",
+      "kind": "button",
+      "refersTo": "action-dark",
+      "description": "The outlined action on the Obsidian band — the address itself, not a generic 'Email me'. Chalk outline and label; Ember on hover.",
+      "html": "<div class=\"ds-action-dark-strip\"><a class=\"ds-action-dark\" href=\"mailto:hello@carlouinely.example\">hello@carlouinely.example</a></div>",
+      "css": ".ds-action-dark-strip { background: var(--color-obsidian, #070607); padding: var(--spacing-40, 40px); border-radius: var(--radius-pills, 800px); display: flex; justify-content: flex-end; } .ds-action-dark { display: inline-flex; align-items: center; justify-content: center; border: 1.5px solid var(--color-chalk, #fff); border-radius: var(--radius-pills, 800px); background: transparent; color: var(--color-chalk, #fff); padding: var(--spacing-12, 12px) var(--spacing-24, 24px); font-family: var(--font-dm-sans, sans-serif); font-size: var(--text-body, 16px); font-weight: 500; line-height: 1.55; text-decoration: none; white-space: nowrap; transition: border-color 150ms cubic-bezier(0.22, 1, 0.36, 1), color 150ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-action-dark:hover { border-color: var(--color-ember, #fc5000); color: var(--color-ember, #fc5000); } .ds-action-dark:focus-visible { outline: 2px solid var(--color-ember, #fc5000); outline-offset: 2px; }"
+    },
+    {
+      "name": "Sulfur Tag",
+      "kind": "chip",
+      "refersTo": "tag-sulfur",
+      "description": "A build kind or an engagement type. Information, never a filter — it has no interactive state.",
+      "html": "<span class=\"ds-tag\">Web App</span>",
+      "css": ".ds-tag { display: inline-block; width: fit-content; border-radius: var(--radius-pills, 800px); background: var(--color-sulfur, #f5f28e); color: var(--color-obsidian, #070607); padding: var(--spacing-4, 4px) var(--spacing-12, 12px); font-family: var(--font-dm-sans, sans-serif); font-size: var(--text-body-sm, 14px); font-weight: 500; line-height: 1.4; }"
+    },
+    {
+      "name": "Limestone Card",
+      "kind": "card",
+      "refersTo": "card-limestone",
+      "description": "The lead Project card: one limestone slab on the pumice canvas, 40px radius, no border and no shadow. Separation is the tone shift alone.",
+      "html": "<article class=\"ds-card\"><span class=\"ds-card-tag\">Web App</span><span class=\"ds-card-year\">2025</span><h3 class=\"ds-card-title\">DARKROOM SYSTEM</h3><p class=\"ds-card-body\">A film photography workflow for scanning, cataloguing, and grading negatives.</p></article>",
+      "css": ".ds-card { background: var(--color-limestone, #f7f6f2); border-radius: var(--radius-cards, 40px); padding: var(--spacing-40, 40px); font-family: var(--font-dm-sans, sans-serif); } .ds-card-tag { display: inline-block; border-radius: var(--radius-pills, 800px); background: var(--color-sulfur, #f5f28e); color: var(--color-obsidian, #070607); padding: 4px 12px; font-size: 14px; font-weight: 500; line-height: 1.4; } .ds-card-year { margin-left: 12px; font-size: 14px; font-weight: 500; color: var(--color-obsidian, #070607); } .ds-card-title { margin: 16px 0 0; font-family: var(--font-pp-neue-corp-compact, 'Bebas Neue', sans-serif); font-size: var(--text-heading-lg, 48px); font-weight: 400; line-height: 1; letter-spacing: 0.02em; text-transform: uppercase; color: var(--color-obsidian, #070607); } .ds-card-body { margin: 16px 0 0; max-width: var(--measure-summary, 36rem); font-size: var(--text-body, 16px); font-weight: 500; line-height: 1.55; color: var(--color-obsidian, #070607); }"
+    },
+    {
+      "name": "Sticky Nav Pill",
+      "kind": "nav",
+      "refersTo": "nav-pill",
+      "description": "The wayfinding chrome: a limestone pill floating on the page canvas with no header background, the wordmark left, links right, and an Ember dot beside the section being read.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Primary\"><a class=\"ds-nav-wordmark\" href=\"#\">carlouinely</a><ul class=\"ds-nav-list\"><li><a class=\"ds-nav-link ds-nav-link-active\" href=\"#\" aria-current=\"location\"><span class=\"ds-nav-dot\"></span>About me</a></li><li><a class=\"ds-nav-link\" href=\"#\"><span class=\"ds-nav-dot\"></span>How I work</a></li></ul><button class=\"ds-nav-trigger\" type=\"button\" aria-label=\"Open menu\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M3 6h18M3 12h18M3 18h18\"/></svg></button></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 9px; max-width: var(--container-page, 1280px); border-radius: var(--radius-pills, 800px); background: var(--color-limestone, #f7f6f2); padding: var(--spacing-12, 12px); font-family: var(--font-dm-sans, sans-serif); } .ds-nav-wordmark { margin-right: auto; color: var(--color-obsidian, #070607); font-size: 16px; font-weight: 500; text-decoration: none; } .ds-nav-list { display: flex; align-items: center; gap: 9px; list-style: none; margin: 0; padding: 0; } .ds-nav-link { display: flex; align-items: center; gap: 8px; border-radius: 800px; padding: 0 12px; color: var(--color-obsidian, #070607); font-size: 16px; font-weight: 500; text-decoration: none; } .ds-nav-dot { width: 8px; height: 8px; flex-shrink: 0; border-radius: 800px; background: var(--color-ember, #fc5000); opacity: 0; transition: opacity 150ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-nav-link-active .ds-nav-dot { opacity: 1; } .ds-nav-link:focus-visible { outline: 2px solid var(--color-ember, #fc5000); outline-offset: 2px; } .ds-nav-trigger { display: flex; align-items: center; border: 0; border-radius: 800px; background: transparent; padding: 12px; color: var(--color-obsidian, #070607); cursor: pointer; } .ds-nav-trigger:focus-visible { outline: 2px solid var(--color-ember, #fc5000); outline-offset: 2px; }"
+    },
+    {
+      "name": "Halftone Media",
+      "kind": "custom",
+      "description": "The brand's only self-made image: 1.5px Ember dots on a 10px grid over a 45° Plasma Violet to Ember gradient. The hero artwork, the Case Study lead, and every Project thumbnail until real screenshots exist.",
+      "html": "<div class=\"ds-halftone\" role=\"img\" aria-label=\"Hero brand artwork\"></div>",
+      "css": ".ds-halftone { aspect-ratio: 16 / 9; border-radius: var(--radius-cards, 40px); background-image: radial-gradient(circle, var(--color-ember, #fc5000) 1.5px, transparent 1.6px), linear-gradient(45deg, var(--color-plasma-violet, #524ae9), var(--color-ember, #fc5000)); background-size: 10px 10px, 100% 100%; }"
+    },
+    {
+      "name": "Specimen Row",
+      "kind": "custom",
+      "description": "The Projects Index unit, reused by the Work list: halftone thumbnail, display-face title, Sulfur kind pill in a fixed column, and the stack on the same baseline, divided from the row above by a dotted top rule. Tool marks are inline simple-icons SVGs in the real build; text-only here.",
+      "html": "<a class=\"ds-row\" href=\"#\"><span class=\"ds-row-rule\" aria-hidden=\"true\"></span><span class=\"ds-row-thumb\" aria-hidden=\"true\"></span><h3 class=\"ds-row-title\">WILDFIRE</h3><span class=\"ds-row-tag\">Digital Signage</span><span class=\"ds-row-stack\">TypeScript · Next.js · Bun</span></a>",
+      "css": ".ds-row { display: grid; grid-template-columns: 128px minmax(0, 17rem) minmax(0, 1fr) 20px; align-items: center; column-gap: 24px; row-gap: 12px; padding: 24px 0; position: relative; font-family: var(--font-dm-sans, sans-serif); text-decoration: none; } .ds-row-rule { position: absolute; inset-inline: 0; top: 0; border-top: 1.5px dotted var(--color-obsidian, #070607); } .ds-row-thumb { display: block; width: 128px; aspect-ratio: 4 / 3; border-radius: var(--radius-small, 16px); background-image: radial-gradient(circle, var(--color-ember, #fc5000) 1.5px, transparent 1.6px), linear-gradient(45deg, var(--color-plasma-violet, #524ae9), var(--color-ember, #fc5000)); background-size: 10px 10px, 100% 100%; } .ds-row-title { margin: 0; font-family: var(--font-pp-neue-corp-compact, 'Bebas Neue', sans-serif); font-size: var(--text-heading, 32px); font-weight: 400; line-height: 1; letter-spacing: 0.02em; text-transform: uppercase; color: var(--color-obsidian, #070607); } .ds-row-tag { display: inline-block; width: fit-content; border-radius: 800px; background: var(--color-sulfur, #f5f28e); color: var(--color-obsidian, #070607); padding: 4px 12px; font-size: 14px; font-weight: 500; line-height: 1.4; } .ds-row-stack { font-size: 14px; font-weight: 500; line-height: 1.4; color: var(--color-obsidian, #070607); } .ds-row:hover .ds-row-title { color: var(--color-ember-ink, #b23500); } .ds-row:focus-visible { outline: 2px solid var(--color-ember, #fc5000); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Caldera",
+    "overview": "Caldera is forge fire on warm limestone. The canvas is raw warm plaster (Pumice #e2e2df); content sits on it as limestone slabs, and the one aggressive chromatic voice — Ember #fc5000 — reads as glowing metal pressed into the surface rather than pigment laid on top of it. Nothing in the system is lifted: no shadow, no bevel, no gradient except the halftone screen. Depth is tonal (Pumice → Limestone → Ember or Obsidian) and articulated by 1.5px dotted Obsidian rules.\n\nThe type carries all the structural weight. PP Neue Corp Compact (substituted by Bebas Neue, then Anton) is set at architectural scale — 48px for a page or section heading, 80–96px for an opening claim, 189px for the largest — and never below 26px, because the ultrabold compressed face loses its industrial character the moment it shrinks. Against it, DM Sans at Medium (500) is the only body weight: a humanist counterpoint that stays quiet so the display type is the loudest thing in any composition.\n\nThe page behaves like a printed catalogue: year chapters, specimen rows, a dated employment spine, all divided by dotted rules. The halftone screen — Ember dots over a Plasma Violet to Ember gradient — is the one image the system makes on its own, and it stands in wherever photography does not exist yet.",
+    "keyCharacteristics": [
+      "Flat and unshadowed at every elevation; depth by tone and rule, never by blur",
+      "Ultrabold compressed display type from 26px to 189px, positive tracking throughout",
+      "One aggressive accent (Ember) with a darkened text weight (Ember Ink)",
+      "Pill controls at 800px, cards at 40px, dotted 1.5px rules as the only divider",
+      "A single authorial motion grammar: blocks are printed, poured, or drawn in, once"
+    ],
+    "rules": [
+      {
+        "name": "The Three-Tone Rule",
+        "body": "Chroma is rationed to Ember (with its Ember Ink text weight), Plasma Violet, and Sulfur. A fourth hue is a different world, not a new token.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ember Ink Rule",
+        "body": "Ember is a fill colour. The moment Ember would become text on Pumice or Limestone, it is Ember Ink. Ember keeps the fill, the dot, the rule, the markers, the focus ring, and the selection.",
+        "section": "colors"
+      },
+      {
+        "name": "The Architectural Scale Rule",
+        "body": "Display type lives at 26px or above. A heading below 26px is body copy in the wrong face; a heading above 189px is a crop, not a heading.",
+        "section": "typography"
+      },
+      {
+        "name": "The Medium-Only Rule",
+        "body": "DM Sans is set at 500 and only 500. Regular disappears against the ultrabold display face; Bold competes with it.",
+        "section": "typography"
+      },
+      {
+        "name": "The Positive Tracking Rule",
+        "body": "Display type keeps +0.02em (0.64px at 32px, ~3.78px at 189px). Negative tracking closes the counters of this particular face.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Law Rule",
+        "body": "If a composition needs a shadow to separate two surfaces, the surfaces are wrong. Reach for tone, a dotted rule, or a band.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Pill-Or-Slab Rule",
+        "body": "If it is clicked, it is a pill. If it holds content, it is a 40px slab. There is no third shape, and no rectangle with a small radius standing in for either.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** use PP Neue Corp Compact at 48px or larger for any heading that needs to feel structural; below 40px the ultrabold weight overwhelms and loses its industrial character.",
+      "**Do** apply 40px border-radius to all cards, content blocks, and non-pill buttons as the default surface radius.",
+      "**Do** use 800px border-radius (full pill) for all buttons, tags, nav containers, and small interactive elements.",
+      "**Do** set primary CTAs to Ember (#fc5000) with Obsidian (#070607) text, at 12px/24px padding — never rectangular, always pill-shaped.",
+      "**Do** keep body text at DM Sans 500. Never drop to Regular, which reads anemic against the ultrabold display type.",
+      "**Do** use the halftone dot pattern (Ember dots on Plasma Violet) as the hero and signature treatment; it is the system's most recognizable motif.",
+      "**Do** layer surfaces by colour contrast (Pumice canvas → Limestone cards → Ember features) rather than shadows or borders.",
+      "**Do** theme the browser's own surfaces from the palette: a 2px Ember focus ring with a 2px offset, Ember selection behind Obsidian text, and a scrollbar mixed from Obsidian into Pumice.",
+      "**Do** hold every paragraph to its measure token — 40rem prose, 36rem evidence column, 46ch lede — instead of inventing a cap per block.",
+      "**Do** balance headings and pretty-set paragraphs (`text-wrap: balance` / `pretty`) so no last line is stranded on one word."
+    ],
+    "donts": [
+      "**Don't** add drop shadows to any element. The system is intentionally flat; shadows would undermine the paper-like warmth.",
+      "**Don't** use rectangular or low-radius buttons; the pill treatment is non-negotiable.",
+      "**Don't** introduce accent colours beyond Ember, Plasma Violet, and Sulfur. The palette is deliberately constrained to three chromatic tones.",
+      "**Don't** use Regular or Bold weights of DM Sans for body copy. Medium (500) is the only correct weight.",
+      "**Don't** set headings below 26px or above 189px. The display type only works at architectural scale.",
+      "**Don't** use Plasma Violet for buttons or controls; it is reserved for the halftone gradient base.",
+      "**Don't** apply negative letter-spacing to PP Neue Corp Compact; the +0.02em positive tracking prevents stroke collision at display sizes.",
+      "**Don't** set text in Ember (#fc5000) on Pumice or Limestone — 2.57:1 and 3.09:1. Ember Ink (#b23500) is the accent's text weight and clears AA on both. Ember stays the fill, the dot, the rule, and the selection colour.",
+      "**Don't** put Chalk text on Ember; Obsidian on Ember is the pairing the primary action already uses.",
+      "**Don't** use monospace outside code, identifiers, and numeric data, or italics anywhere — the system has neither in its voice."
+    ]
+  }
+}
