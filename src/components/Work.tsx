@@ -61,7 +61,7 @@ function LeadCard({ project }: { project: Project }) {
       >
         <div>
           <ProjectMeta project={project} />
-          <h3 className="mt-16 font-pp-neue-corp-compact text-heading-lg font-regular tracking-heading text-obsidian uppercase transition-colors group-hover:text-ember lg:text-heading-2xl">
+          <h3 className="mt-16 font-pp-neue-corp-compact text-heading-lg font-regular tracking-heading text-obsidian uppercase transition-colors group-hover:text-ember-ink lg:text-heading-2xl">
             {project.title}
           </h3>
           <p className="mt-16 font-dm-sans text-body md:text-body-lg text-obsidian">
@@ -123,7 +123,7 @@ function HighlightRow({ project }: { project: Project }) {
         </div>
 
         <div className="min-w-0 md:col-start-2 md:row-start-1">
-          <h3 className="font-pp-neue-corp-compact text-subheading font-regular tracking-heading text-obsidian uppercase transition-colors group-hover:text-ember md:text-heading">
+          <h3 className="font-pp-neue-corp-compact text-subheading font-regular tracking-heading text-obsidian uppercase transition-colors group-hover:text-ember-ink md:text-heading">
             {project.title}
           </h3>
           <div className="mt-8">
@@ -135,13 +135,13 @@ function HighlightRow({ project }: { project: Project }) {
             18px the summary column would otherwise run past 85ch. The stack sits
             under it in the DM Sans step the Index row already uses. */}
         <div className="col-span-2 col-start-2 min-w-0 md:col-span-1 md:col-start-3 md:row-start-1">
-          <p className="max-w-[36rem] font-dm-sans text-body text-obsidian md:text-body-lg">
+          <p className="max-w-[var(--measure-summary)] font-dm-sans text-body text-obsidian md:text-body-lg">
             {project.summary}
           </p>
           <StackList stack={project.stack} className="mt-16 text-body-sm text-obsidian" />
         </div>
 
-        <ArrowGlyph className="arrow-nudge col-start-3 row-start-1 self-center text-obsidian transition-colors group-hover:text-ember md:col-start-4" />
+        <ArrowGlyph className="arrow-nudge col-start-3 row-start-1 self-center text-obsidian transition-colors group-hover:text-ember-ink md:col-start-4" />
       </Link>
     </article>
   )

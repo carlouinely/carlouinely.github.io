@@ -15,7 +15,7 @@ const PROFILES = [
 ] as const
 
 const TONE = {
-  light: 'text-obsidian hover:text-ember',
+  light: 'text-obsidian hover:text-ember-ink',
   dark: 'text-chalk hover:text-ember',
 } as const
 

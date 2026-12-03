@@ -66,7 +66,7 @@ function ProjectRow({ project }: { project: Project }) {
           />
         </div>
 
-        <h3 className="font-pp-neue-corp-compact text-heading font-regular tracking-heading text-obsidian uppercase transition-colors group-hover:text-ember">
+        <h3 className="font-pp-neue-corp-compact text-heading font-regular tracking-heading text-obsidian uppercase transition-colors group-hover:text-ember-ink">
           {project.title}
         </h3>
 
@@ -96,7 +96,7 @@ function ProjectRow({ project }: { project: Project }) {
         <Link
           to="/projects/$slug"
           params={{ slug: project.slug }}
-          className="mt-16 inline-flex items-center gap-8 font-dm-sans text-body text-obsidian transition-colors hover:text-ember"
+          className="mt-16 inline-flex items-center gap-8 font-dm-sans text-body text-obsidian transition-colors hover:text-ember-ink"
         >
           <span className="underline">Read the case study</span>
           <ArrowGlyph className="arrow-nudge" />
@@ -183,7 +183,7 @@ function ProjectsIndex() {
               key={year}
               href={`#year-${year}`}
               aria-label={`Projects from ${year}`}
-              className="font-dm-sans text-body-sm text-obsidian underline-offset-2 transition-colors hover:text-ember hover:underline"
+              className="font-dm-sans text-body-sm text-obsidian underline-offset-2 transition-colors hover:text-ember-ink hover:underline"
             >
               {year}
             </a>

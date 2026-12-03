@@ -40,7 +40,7 @@ export function Hero() {
         className="hero-rule page-gap border-t-[1.5px] border-dotted border-obsidian"
       />
 
-      <div className="hero-rail page-gap flex flex-col gap-24 md:flex-row md:items-center md:justify-between md:gap-40">
+      <div className="hero-rail page-gap flex flex-col gap-24 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-40">
         <div className="flex flex-wrap items-center gap-x-16 gap-y-8">
           <p className="font-dm-sans text-body text-obsidian">{site.location}</p>
           <p className="w-fit rounded-pills bg-sulfur px-12 py-4 font-dm-sans text-body-sm text-obsidian uppercase">

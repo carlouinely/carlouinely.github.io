@@ -46,7 +46,7 @@ export function Footer() {
             hero's claim and its artwork do: the action belongs to the sentence
             above it, not floating at the top of the block. */}
         <div className="flex flex-wrap items-end justify-between gap-x-24 gap-y-16">
-          <div className="max-w-[48ch]">
+          <div className="max-w-[var(--measure-lede)]">
             <h2 className="font-pp-neue-corp-compact text-heading-lg font-regular tracking-heading uppercase md:text-heading-2xl">
               Let&apos;s talk
             </h2>

@@ -19,11 +19,11 @@ function CreditedRow({ project }: { project: Project }) {
       params={{ slug: project.slug }}
       className="group grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-16 gap-y-8 py-16"
     >
-      <span className="font-pp-neue-corp-compact text-subheading font-regular tracking-heading text-obsidian uppercase transition-colors group-hover:text-ember">
+      <span className="font-pp-neue-corp-compact text-subheading font-regular tracking-heading text-obsidian uppercase transition-colors group-hover:text-ember-ink">
         {project.title}
       </span>
 
-      <ArrowGlyph className="arrow-nudge row-span-2 self-center text-obsidian transition-colors group-hover:text-ember" />
+      <ArrowGlyph className="arrow-nudge row-span-2 self-center text-obsidian transition-colors group-hover:text-ember-ink" />
 
       <div className="col-span-2 flex flex-wrap items-center gap-x-16 gap-y-8">
         <span className="font-dm-sans text-body-sm text-obsidian">{project.year}</span>
@@ -119,10 +119,10 @@ export function Experience() {
               </div>
 
               <div className="col-start-2 row-start-3 mt-8 lg:col-start-3 lg:row-start-2">
-                <p className="max-w-[36rem] font-dm-sans text-body md:text-body-lg text-obsidian">
+                <p className="max-w-[var(--measure-summary)] font-dm-sans text-body md:text-body-lg text-obsidian">
                   {role.summary}
                 </p>
-                <ul className="mt-16 max-w-[36rem] list-disc space-y-12 pl-24 font-dm-sans text-body text-obsidian marker:text-ember md:text-body-lg">
+                <ul className="mt-16 max-w-[var(--measure-summary)] list-disc space-y-12 pl-24 font-dm-sans text-body text-obsidian marker:text-ember md:text-body-lg">
                   {role.outcomes.map((outcome) => (
                     <li key={outcome}>{outcome}</li>
                   ))}

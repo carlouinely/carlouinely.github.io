@@ -3,6 +3,11 @@
 
 @theme {
   --color-ember: #fc5000;
+  /* The same Ember at text weight. #fc5000 is a fill colour: as text on Pumice
+     it measures 2.57:1, so every label that turns Ember on a light surface uses
+     this darker cut instead (4.76:1 on Pumice, 5.71:1 on Limestone). Never a
+     fill — buttons, dots, rules, and selection stay on --color-ember. */
+  --color-ember-ink: #b23500;
   --color-plasma-violet: #524ae9;
   --color-sulfur: #f5f28e;
   --color-limestone: #f7f6f2;
@@ -99,6 +104,14 @@
      text, the in-body figures, and the closing navigation all answer to it. */
   --measure-prose: 40rem;
 
+  /* The three other measures a block can hold. A wide statement paragraph (the
+     About lede, the closing ask) and the centred Case Study masthead each get a
+     name of their own, and the evidence column inside a wide Work or employment
+     row shares one, so no block reinvents its own cap. */
+  --measure-lede: 46ch;
+  --measure-summary: 36rem;
+  --measure-header: 52rem;
+
   /* Motion is restrained and one-shot. The easing is a soft ease-out and the
      two durations cover the scroll reveal and the hero entrance. */
   --ease-reveal: cubic-bezier(0.22, 1, 0.36, 1);
@@ -126,6 +139,17 @@
   body {
     font-family: var(--font-dm-sans);
     font-weight: var(--font-weight-medium);
+  }
+
+  /* Two-word last lines and stranded words read as accidents at every size, so
+     every heading balances its lines and every paragraph avoids a widow. Both
+     are hints: an unsupporting browser keeps its own breaks. */
+  :is(h1, h2, h3) {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
   }
 
   /* Browser surfaces carry the palette too: focus is Ember against every
@@ -435,8 +459,8 @@
   }
 
   .action-pill--quiet:not(:disabled):hover {
-    border-color: var(--color-ember);
-    color: var(--color-ember);
+    border-color: var(--color-ember-ink);
+    color: var(--color-ember-ink);
   }
 
   /* The outlined action on the site's one dark surface, where the quiet pill's
@@ -561,8 +585,10 @@
     list-style: decimal;
   }
 
+  /* The same rhythm the employment outcomes use: one list reads the same
+     whether it sits in a Case Study or beside a role. */
   .prose li + li {
-    margin-top: var(--spacing-8);
+    margin-top: var(--spacing-12);
   }
 
   .prose li::marker {
@@ -576,7 +602,7 @@
   }
 
   .prose a:hover {
-    color: var(--color-ember);
+    color: var(--color-ember-ink);
   }
 
   .prose code {

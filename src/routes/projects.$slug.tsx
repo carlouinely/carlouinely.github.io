@@ -68,12 +68,12 @@ function Fact({
 function CaseStudyHeader({ project }: { project: Project }) {
   return (
     <header>
-      <div className="mx-auto flex max-w-[52rem] flex-col items-center text-center">
+      <div className="mx-auto flex max-w-[var(--measure-header)] flex-col items-center text-center">
         <h1 className="font-pp-neue-corp-compact text-heading-lg font-regular tracking-heading text-obsidian uppercase md:text-heading-2xl">
           {project.title}
         </h1>
 
-        <p className="page-head max-w-[var(--measure-prose)] font-dm-sans text-body md:text-body-lg text-obsidian">
+        <p className="page-head max-w-[var(--measure-prose)] text-balance font-dm-sans text-body md:text-body-lg text-obsidian">
           {project.summary}
         </p>
       </div>
@@ -103,7 +103,7 @@ function CaseStudyHeader({ project }: { project: Project }) {
 
         {project.repo ? (
           <Fact label="Source" className="min-w-[5rem] flex-1">
-            <a href={project.repo} className="underline hover:text-ember">
+            <a href={project.repo} className="underline hover:text-ember-ink">
               Repository
             </a>
           </Fact>
@@ -130,7 +130,7 @@ function TableOfContents({ outline }: { outline: Project['outline'] }) {
           <li key={heading.id}>
             <a
               href={`#${heading.id}`}
-              className="block py-4 font-dm-sans text-body-sm leading-body text-obsidian transition-colors hover:text-ember"
+              className="block py-4 font-dm-sans text-body-sm leading-body text-obsidian transition-colors hover:text-ember-ink"
             >
               {heading.text}
             </a>
@@ -164,7 +164,7 @@ function ReadingNavigation({ project }: { project: Project }) {
               to="/projects/$slug"
               params={{ slug: previous.slug }}
               aria-label={`Previous Project: ${previous.title}`}
-              className="mt-8 block font-dm-sans text-body-lg text-obsidian underline underline-offset-2 hover:text-ember"
+              className="mt-8 block font-dm-sans text-body-lg text-obsidian underline underline-offset-2 hover:text-ember-ink"
             >
               {previous.title}
             </Link>
@@ -180,7 +180,7 @@ function ReadingNavigation({ project }: { project: Project }) {
               to="/projects/$slug"
               params={{ slug: next.slug }}
               aria-label={`Next Project: ${next.title}`}
-              className="mt-8 block font-dm-sans text-body-lg text-obsidian underline underline-offset-2 hover:text-ember"
+              className="mt-8 block font-dm-sans text-body-lg text-obsidian underline underline-offset-2 hover:text-ember-ink"
             >
               {next.title}
             </Link>
@@ -194,13 +194,13 @@ function ReadingNavigation({ project }: { project: Project }) {
         {/* Plain anchors, so neither is marked as the page you are already on. */}
         <a
           href="/projects"
-          className="font-dm-sans text-body-sm text-obsidian underline underline-offset-2 hover:text-ember"
+          className="font-dm-sans text-body-sm text-obsidian underline underline-offset-2 hover:text-ember-ink"
         >
           Back to projects
         </a>
         <a
           href="/"
-          className="font-dm-sans text-body-sm text-obsidian underline underline-offset-2 hover:text-ember"
+          className="font-dm-sans text-body-sm text-obsidian underline underline-offset-2 hover:text-ember-ink"
         >
           Back to home
         </a>
